@@ -1,4 +1,4 @@
-# AutoEncoderST
+# Heterotic Orbiencoder
 
 
 ## Introduction
