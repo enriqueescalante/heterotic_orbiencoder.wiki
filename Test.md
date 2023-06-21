@@ -72,6 +72,7 @@ Here we show the animation for machine #1 and initialization #2
 
 [initialization #1 machine #2]{}
 
+![space_latent_machine1_comp_2](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/781e6ece-dae5-477a-ae60-665f12a8fc33)
 
 Here we show the animation for machine #2 and initialization #1
 
