@@ -55,12 +55,15 @@ We present four different examples, besides the results shown in [article](https
 *Info:*<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Processes:* 373 Uptime: 69d 5h 55m Memory: 31.17 GiB used: 9.84 GiB (31.6%) <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Init:* systemd runlevel: 5 Shell: python3 inxi: 3.0.38 <br>
+
+
 ### Evolution of the trainings
 Part of our interesting results was the possibility to localize and separate the models coming from two different geometries. We show a GIF for each machine & initialization as the training goes from epoch 100 to epoch 500.<br>
 [initialization #1 machine #1]{}
 
 Here we show the animation for machine #1 and initialization #1
 [initialization #2 machine #1]{}
+![space_latent_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/d3cdb467-b6aa-48e6-b033-7e799b2b2bed)
 
 
 Here we show the animation for machine #1 and initialization #2
