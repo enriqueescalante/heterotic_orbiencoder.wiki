@@ -11,15 +11,15 @@ We present four different examples, besides the results shown in [article](https
   &nbsp;&nbsp;&nbsp;&nbsp;*Info:* 16-core (8-mt/8-st) model: 12th Gen Intel Core i9-12900KF bits: 64 <br>
     &nbsp;&nbsp;&nbsp;&nbsp;*type:* MST AMCP cache: L2: 14 MiB <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Speed (MHz):* avg: 2899 min/max: 800/5100:5200:3900 <br> 
-*Graphics:*<br>
+**Graphics:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* NVIDIA GA106 [GeForce RTX 3060 Lite Hash Rate] driver: nvidia 
     v: 515.105.01 <br>
-*Drives:*<br>
+**Drives:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Local Storage:* total: 931.51 GiB used: 27.68 GiB (3.0%)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*ID-1:* /dev/nvme0n1 vendor: Kingston model: SNV2S1000G size: 931.51 GiB<br>
-%<>Swap:
-%  <>ID-1: swap-1 type: partition size: 30.45 GiB used: 0 KiB (0.0%)
-%	  <>dev: /dev/nvme0n1p2 <br>
+**Swap:**<br>
+   &nbsp;&nbsp;&nbsp;&nbsp;ID-1: swap-1 type: partition size: 30.45 GiB used: 0 KiB (0.0%) <br>
+ &nbsp;&nbsp;&nbsp;&nbsp;dev: /dev/nvme0n1p2 <br>
 *Info:*<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Processes:* 360 Uptime: 27d 21h 23m Memory: 62.65 GiB used: 1.73 GiB (2.8%)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Init:* systemd runlevel: 5 Shell: python3 inxi: 3.3.13<br>
