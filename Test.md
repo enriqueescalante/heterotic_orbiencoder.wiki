@@ -7,7 +7,7 @@ We present four different examples, besides the results shown in [article](https
   	&nbsp;&nbsp;&nbsp;&nbsp;*Kernel:* 5.19.0-42-generic x86_64 bits: 64<br>
     &nbsp;&nbsp;&nbsp;&nbsp;*Distro:* Ubuntu 22.04.2 LTS (Jammy Jellyfish)<br>
 **Machine:**<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Motherboard:* Desktop Mobo: Micro-Star model: PRO Z790-P WIFI (MS-7E06) v: 2.0 <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Motherboard:* Micro-Star model: PRO Z790-P WIFI (MS-7E06) v: 2.0 <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Info:* 16-core (8-mt/8-st) model: 12th Gen Intel Core i9-12900KF bits: 64 <br>
     &nbsp;&nbsp;&nbsp;&nbsp;*type:* MST AMCP cache: L2: 14 MiB <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Speed (MHz):* avg: 2899 min/max: 800/5100:5200:3900 <br> 
