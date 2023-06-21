@@ -59,27 +59,29 @@ We present four different examples, besides the results shown in [article](https
 
 ### Evolution of the trainings
 Part of our interesting results was the possibility to localize and separate the models coming from two different geometries. We show a GIF for each machine & initialization as the training goes from epoch 100 to epoch 500.<br>
-[initialization #1 machine #1]{}
-![space_latent_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/d3cdb467-b6aa-48e6-b033-7e799b2b2bed)
+
 
 Here we show the animation for machine #1 and initialization #1
-[initialization #2 machine #1]{}
+
+![space_latent_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/d3cdb467-b6aa-48e6-b033-7e799b2b2bed)
+
+
+Here we show the animation for machine #1 and initialization #2
 ![space_latent_machine2_comp1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/e0f49058-158c-449b-9171-0502072651dc)
 
 
 
-Here we show the animation for machine #1 and initialization #2
-
-[initialization #1 machine #2]{}
-
-![space_latent_machine1_comp_2](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/781e6ece-dae5-477a-ae60-665f12a8fc33)
-
 Here we show the animation for machine #2 and initialization #1
-
-[initialization #2 machine #2]{}
+![space_latent_machine1_comp_2](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/781e6ece-dae5-477a-ae60-665f12a8fc33)
 
 
 Here we show the animation for machine #2 and initialization #2  
+
+
+
+
+
+
 
 ### Promising models location
 Another very interesting feature obtained in our results is that the promising models e.g. MSSM models tend to locate near to the boundary that separates the encoded models from each geometry. This result is also present in our follow-up explorations, as the following plots show.<br>
