@@ -1,5 +1,5 @@
 # Follow-up robustness exploration
-We claim that the results obtained in this [article]{https://arxiv.org/pdf/2212.00821.pdf} are beyond a mere statistical curiosity that was achieved by particular parameters or initialization of our machine. Here we explore some examples that show the robustness of the results shown.
+We claim that the results obtained in this [article](https://arxiv.org/pdf/2212.00821.pdf) are beyond a mere statistical curiosity that was achieved by particular parameters or initialization of our machine. Here we explore some examples that show the robustness of the results shown.
 
 We present four different examples, besides the results shown in [article]{https://arxiv.org/pdf/2212.00821.pdf}, We trained two different machines initialized in two different ways each. The machines have the following specs.
 
