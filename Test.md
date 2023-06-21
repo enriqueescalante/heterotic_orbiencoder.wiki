@@ -61,21 +61,19 @@ We present four different examples, besides the results shown in [article](https
 Part of our interesting results was the possibility to localize and separate the models coming from two different geometries. We show a GIF for each machine & initialization as the training goes from epoch 100 to epoch 500.<br>
 
 
-Here we show the animation for machine #1 and initialization #1
-
-![space_latent_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/d3cdb467-b6aa-48e6-b033-7e799b2b2bed)
-
-
-Here we show the animation for machine #1 and initialization #2
-![space_latent_machine2_comp1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/e0f49058-158c-449b-9171-0502072651dc)
+Here we show the animation for computer #1 and initialization #1
+![space_latent_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/aaf5f2e7-5141-4181-a1b8-5e8bffe8184b)
 
 
+Here we show the animation for computer #1 and initialization #2
+![space_latent_machine2_comp1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/989aae72-b87d-4cc3-ae69-3af6b9f335af)
 
-Here we show the animation for machine #2 and initialization #1
+
+Here we show the animation for computer #2 and initialization #1
 ![space_latent_machine1_comp_2](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/781e6ece-dae5-477a-ae60-665f12a8fc33)
 
 
-Here we show the animation for machine #2 and initialization #2  
+Here we show the animation for computer #2 and initialization #2  
 
 
 
@@ -86,12 +84,14 @@ Here we show the animation for machine #2 and initialization #2
 ### Promising models location
 Another very interesting feature obtained in our results is that the promising models e.g. MSSM models tend to locate near to the boundary that separates the encoded models from each geometry. This result is also present in our follow-up explorations, as the following plots show.<br>
 
-[Machine#1 no le entendí a tu letra #1 ]{}
-	
-[Machine#1 no le entendí a tu letra #2 ]{}
+Here we show the promising models for computer #1 and initialization #1
+![viables_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/1e569def-00ef-4fd1-a9e2-17f8b00457ce)
 
 
-[Machine#2 no le entendí a tu letra #2 ]{}
+Here we show the promising models for computer #1 and initialization #2
+![viables_machine2_comp1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/22c1978b-210e-411d-a70d-15ee23c29586)
 
 
-[Machine#2 no le entendí a tu letra #2 ]{}
+Here we show the promising models for computer #2 and initialization #1
+![viables_machine1_comp1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/5ecf80bb-5344-4dba-8a1f-9a28397c92dd)
+
