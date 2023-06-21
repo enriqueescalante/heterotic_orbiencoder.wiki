@@ -9,7 +9,8 @@ We present four different examples, besides the results shown in [article](https
 **Machine:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Motherboard:* Micro-Star model: PRO Z790-P WIFI (MS-7E06) v: 2.0 <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Info:* 16-core (8-mt/8-st) model: 12th Gen Intel Core i9-12900KF bits: 64 <br>
-    &nbsp;&nbsp;&nbsp;&nbsp;*type:* MST AMCP cache: L2: 14 MiB <br>
+    &nbsp;&nbsp;&nbsp;&nbsp;*Type:* MST AMCP 
+&nbsp;&nbsp;&nbsp;&nbsp;*Cache:* L2: 14 MiB <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Speed (MHz):* avg: 2899 min/max: 800/5100:5200:3900 <br> 
 **Graphics:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* NVIDIA GA106 [GeForce RTX 3060 Lite Hash Rate] driver: nvidia 
@@ -22,8 +23,11 @@ We present four different examples, besides the results shown in [article](https
  &nbsp;&nbsp;&nbsp;&nbsp;*Dev:* /dev/nvme0n1p2 <br>
 **Memory:**<br>
  &nbsp;&nbsp;&nbsp;&nbsp;*Total:* 31.17 GiB used: 9.71 GiB (31.2%) <br>
- &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* ChannelA-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR<br> 
- &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* ChannelB-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR<br> 
+ &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* ChannelA-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill<br> 
+ &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* ChannelB-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill<br>
+
+
+ 
 ### Computer # 2
 
 *System:*<br>
