@@ -18,12 +18,12 @@ We present four different examples, besides the results shown in [article](https
   &nbsp;&nbsp;&nbsp;&nbsp;*Local Storage:* total: 931.51 GiB used: 27.68 GiB (3.0%)<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*ID-1:* /dev/nvme0n1 vendor: Kingston model: SNV2S1000G size: 931.51 GiB<br>
 **Swap:**<br>
-   &nbsp;&nbsp;&nbsp;&nbsp;ID-1: swap-1 type: partition size: 30.45 GiB used: 0 KiB (0.0%) <br>
- &nbsp;&nbsp;&nbsp;&nbsp;dev: /dev/nvme0n1p2 <br>
-*Info:*<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Processes:* 360 Uptime: 27d 21h 23m Memory: 62.65 GiB used: 1.73 GiB (2.8%)<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Init:* systemd runlevel: 5 Shell: python3 inxi: 3.3.13<br>
-
+   &nbsp;&nbsp;&nbsp;&nbsp;*Type:* partition size: 30.45 GiB used: 0 KiB (0.0%) <br>
+ &nbsp;&nbsp;&nbsp;&nbsp;*Dev:* /dev/nvme0n1p2 <br>
+**Memory:**<br>
+ &nbsp;&nbsp;&nbsp;&nbsp;*Total:* 31.17 GiB used: 9.71 GiB (31.2%) 
+ &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* ChannelA-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR 
+ &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* ChannelB-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR 
 ### Computer # 2
 
 *System:*<br>
