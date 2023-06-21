@@ -21,9 +21,9 @@ We present four different examples, besides the results shown in [article](https
    &nbsp;&nbsp;&nbsp;&nbsp;*Type:* partition size: 30.45 GiB used: 0 KiB (0.0%) <br>
  &nbsp;&nbsp;&nbsp;&nbsp;*Dev:* /dev/nvme0n1p2 <br>
 **Memory:**<br>
- &nbsp;&nbsp;&nbsp;&nbsp;*Total:* 31.17 GiB used: 9.71 GiB (31.2%) 
- &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* ChannelA-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR 
- &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* ChannelB-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR 
+ &nbsp;&nbsp;&nbsp;&nbsp;*Total:* 31.17 GiB used: 9.71 GiB (31.2%) <br>
+ &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* ChannelA-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR<br> 
+ &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* ChannelB-DIMM2 size: 16 GiB speed: 2133 MT/s type: DDR4 manufacturer: G-Skill part-no: F4-3200C16-16GTZR<br> 
 ### Computer # 2
 
 *System:*<br>
