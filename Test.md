@@ -1,6 +1,8 @@
 # Follow-up robustness exploration
 We claim that the results obtained in this [article](https://arxiv.org/pdf/2212.00821.pdf) are beyond a mere statistical result that was achieved by particular parameters or initialization of our machine. Here we explore some examples that show the robustness of the results shown.
 
+## Computers characteristics
+
 We present four different examples, besides the results shown in [article](https://arxiv.org/pdf/2212.00821.pdf), We trained two different computers initialized in two different ways each. The computers have the following specs.:
 ### Computer # 1
 **System:**<br>
