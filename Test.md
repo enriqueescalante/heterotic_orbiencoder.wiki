@@ -28,33 +28,31 @@ We present four different examples, besides the results shown in [article](https
 
 
  
+
 ### Computer # 2
 
-*System:*<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Kernel:* 5.15.0-69-generic x86_64 bits: 64 Console: tty 3 <br>
+**System:**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Kernel:* 5.15.0-69-generic x86_64 bits: 64 <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Distro:* Ubuntu 20.04.5 LTS (Focal Fossa)<br> 
-*Machine:*<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Type:* Desktop System: ASUS product: N/A v: N/A <br> 
-  &nbsp;&nbsp;&nbsp;&nbsp;*serial:* <superuser/root required><br> 
-  &nbsp;&nbsp;&nbsp;&nbsp;*Mobo:* ASUSTeK model: PRIME B460M-A R2.0 v: Rev 1.xx <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*serial:* <superuser/root required> UEFI: American Megatrends v: 0210 <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*date:* 04/22/2021<br> 
-*CPU:*<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Topology:* 10-Core model: Intel Core i9-10900K bits: 64 type: MT MCP 
+**Machine:**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Motherboard:* ASUSTeK model: PRIME B460M-A R2.0 v: Rev 1.xx <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Info:* 10-Core model: Intel Core i9-10900K bits: 64 <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*type:* MT MCP 
   L2 cache: 20.0 MiB<br> 
-  &nbsp;&nbsp;&nbsp;&nbsp;*Speed:* 800 MHz min/max: 800/5300 MHz <br> 
-*Graphics:*<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Speed:* 800 MHz min/max: 800/5300 MHz <br>
+**Graphics:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Device-1:* Intel driver: i915 v: kernel<br> 
   &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* NVIDIA GP107GL [Quadro P620] driver: nvidia v: 515.105.01<br> 
-  &nbsp;&nbsp;&nbsp;&nbsp;*Display:* server: X.org 1.20.13 driver: modesetting,nvidia 
-  unloaded: fbdev,nouveau,vesa tty: 80x24 <br>
-*Drives:*<br>
+**Drives:**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;*Local Storage:* total: 4.55 TiB used: 150.65 GiB (3.2%) <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*ID-1:* /dev/nvme0n1 vendor: Kingston model: SNVS1000G size: 931.51 GiB <br>
   &nbsp;&nbsp;&nbsp;&nbsp;*ID-2:* /dev/sda vendor: Seagate model: ST4000DM004-2CV104 size: 3.64 TiB <br>
-*Info:*<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Processes:* 373 Uptime: 69d 5h 55m Memory: 31.17 GiB used: 9.84 GiB (31.6%) <br>
-  &nbsp;&nbsp;&nbsp;&nbsp;*Init:* systemd runlevel: 5 Shell: python3 inxi: 3.0.38 <br>
+**Memory:**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*RAM:* total: 62.65 GiB used: 1.58 GiB (2.5%)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Device-2:* Controller0-DIMMA2 size: 32 GiB
+    speed: 4800 MT/s type: DDR5 manufacturer: Kingston<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;*Device-4:* Controller1-DIMMB2 &nbsp;&nbsp;&nbsp;&nbsp;*size:* 32 GiB
+    speed: 4800 MT/s type: DDR5 manufacturer: Kingston <br>
 
 
 ### Evolution of the trainings
