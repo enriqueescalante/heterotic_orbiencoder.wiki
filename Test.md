@@ -75,6 +75,7 @@ Here we show the animation for computer #2 and initialization #1
 
 Here we show the animation for computer #2 and initialization #2  
 
+![space_latent_machine2_comp2](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/6241c754-7694-4e67-b3be-ec16e3a494f0)
 
 
 
@@ -95,3 +96,6 @@ Here we show the promising models for computer #1 and initialization #2
 Here we show the promising models for computer #2 and initialization #1
 ![viables_machine1_comp1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/5ecf80bb-5344-4dba-8a1f-9a28397c92dd)
 
+Here we show the promising models for computer #2 and initialization #2
+
+![viables_machine2_comp2](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/aab808a6-41cd-485d-8f6c-5d1dbeaaae85)
