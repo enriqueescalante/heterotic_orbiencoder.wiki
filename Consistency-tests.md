@@ -88,7 +88,7 @@ Here we show the animation for computer #2 and initialization #2
 Another very interesting feature obtained in our results is that the promising models e.g. MSSM models tend to locate near to the boundary that separates the encoded models from each geometry. This result is also present in our follow-up explorations, as the following plots show.<br>
 
 Here we show the promising models for computer #1 and initialization #1
-![viables_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/1e569def-00ef-4fd1-a9e2-17f8b00457ce)
+![viables_machine1_comp_1](https://github.com/enriqueescalante/heterotic_orbiencoder/assets/19498467/26bd8851-75e4-43f2-9ac5-54dd02ff6307)
 
 
 Here we show the promising models for computer #1 and initialization #2
